@@ -1,0 +1,133 @@
+{
+    "columns": [
+        {
+            "key": "1",
+            "title": "Id",
+            "dataIndex": "id"
+        },
+        {
+            "key": "2",
+            "title": "Name",
+            "dataIndex": "name"
+        },
+        {
+            "key": "3",
+            "title": "Start Date",
+            "dataIndex": "start_date"
+        },
+        {
+            "key": "4",
+            "title": "Last Working Date",
+            "dataIndex": "last_working_date"
+        },
+        {
+            "key": "5",
+            "title": "Email",
+            "dataIndex": "email"
+        },
+        {
+            "key": "6",
+            "title": "Working Calendar",
+            "dataIndex": "working_calendar"
+        },
+        {
+            "key": "7",
+            "title": "Disable Parallel Booking",
+            "dataIndex": "disable_parallel_booking"
+        },
+        {
+            "key": "8",
+            "title": "Overload Threshold",
+            "dataIndex": "overload_threshold"
+        },
+        {
+            "key": "9",
+            "title": "Capacity",
+            "dataIndex": "capacity"
+        },
+        {
+            "key": "10",
+            "title": "Sitting Option",
+            "dataIndex": "sitting_option"
+        },
+        {
+            "key": "11",
+            "title": "Facilities",
+            "dataIndex": "Facilities"
+        },
+        {
+            "key": "12",
+            "title": "Room No",
+            "dataIndex": "room_no"
+        },
+        {
+            "key": "13",
+            "title": "Floor",
+            "dataIndex": "floor"
+        },
+        {
+            "key": "14",
+            "title": "Building",
+            "dataIndex": "building"
+        },
+        {
+            "key": "15",
+            "title": "Phone",
+            "dataIndex": "phone"
+        },
+        {
+            "key": "16",
+            "title": "Timezones Id",
+            "dataIndex": "timezones_id"
+        },
+        {
+            "key": "17",
+            "title": "Tags",
+            "dataIndex": "tags"
+        },
+        {
+            "key": "18",
+            "title": "Active",
+            "dataIndex": "active"
+        },
+        {
+            "key": "19",
+            "title": "Created By",
+            "dataIndex": "created_by",
+            "fk_replace_store":"user",
+            "fk_replace_col_key":"name"
+        },
+        {
+            "key": "20",
+            "title": "Updated By",
+            "dataIndex": "updated_by",
+            "fk_replace_store":"user",
+            "fk_replace_col_key":"name"
+        },
+        {
+            "key": "21",
+            "title": "Org Id",
+            "dataIndex": "org_id"
+        },
+        {
+            "key": "22",
+            "title": "Dept Id",
+            "dataIndex": "dept_id"
+        },
+        {
+            "key": "23",
+            "title": "Bu Id",
+            "dataIndex": "bu_id"
+        },
+        {
+            "key": "24",
+            "title": "Created At",
+            "dataIndex": "created_at"
+        },
+        {
+            "key": "25",
+            "title": "Updated At",
+            "dataIndex": "updated_at"
+        }
+    ]
+}

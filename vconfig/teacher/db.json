@@ -1,0 +1,259 @@
+{
+    "columns": [
+        {
+            "name": "pincode",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "int",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 10,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "firstname",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "varchar",
+            "CHARACTER_MAXIMUM_LENGTH": 255,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "lastname",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "varchar",
+            "CHARACTER_MAXIMUM_LENGTH": 255,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "city",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "varchar",
+            "CHARACTER_MAXIMUM_LENGTH": 255,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "address",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "varchar",
+            "CHARACTER_MAXIMUM_LENGTH": 255,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "date",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "date",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "email",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "varchar",
+            "CHARACTER_MAXIMUM_LENGTH": 255,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "bigint",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 19,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "0",
+            "DATA_TYPE": "tinyint",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 3,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "overload_threshold",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "int",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 10,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "capacity",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "int",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 10,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "sitting_option",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "bigint",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 19,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "Facilities",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "bigint",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 19,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "varchar",
+            "CHARACTER_MAXIMUM_LENGTH": 50,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "floor",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "varchar",
+            "CHARACTER_MAXIMUM_LENGTH": 50,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "building",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "varchar",
+            "CHARACTER_MAXIMUM_LENGTH": 100,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "contactnumber",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "varchar",
+            "CHARACTER_MAXIMUM_LENGTH": 50,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "timezones_id",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "bigint",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 19,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "tags",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "text",
+            "CHARACTER_MAXIMUM_LENGTH": 65535,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "active",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "0",
+            "DATA_TYPE": "tinyint",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 3,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "created_by_id",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "bigint",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 19,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "updated_by_id",
+            "IS_NULLABLE": "NO",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "bigint",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 19,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "org_id",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "bigint",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 19,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "dept_id",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "bigint",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 19,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "bu_id",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "null",
+            "DATA_TYPE": "bigint",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": 19,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "created_at",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+            "DATA_TYPE": "timestamp",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        },
+        {
+            "name": "updated_at",
+            "IS_NULLABLE": "YES",
+            "COLUMN_DEFAULT": "CURRENT_TIMESTAMP",
+            "DATA_TYPE": "timestamp",
+            "CHARACTER_MAXIMUM_LENGTH": null,
+            "NUMERIC_PRECISION": null,
+            "CHARACTER_MINIMUM_LENGTH": ""
+        }
+    ],
+    "ColumnArray": "id,name,start_date,last_working_date,email,working_calendar,disable_parallel_booking,overload_threshold,capacity,sitting_option,Facilities,room_no,floor,building,phone,timezones_id,tags,active,created_by,updated_by,org_id,dept_id,bu_id,created_at,updated_at",
+    "TableName": "meeting_room",
+    "DatabaseName": "task_track"
+}
